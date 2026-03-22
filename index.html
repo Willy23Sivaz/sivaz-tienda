@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>SIVAZ - Materia Prima para Panaderos</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffaf0;
+}
+
+/* HEADER */
+header {
+  background: #d4a017;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* CONTENIDO */
+.container {
+  padding: 30px;
+  text-align: center;
+}
+
+h2 {
+  color: #b8860b;
+}
+
+/* PRODUCTOS */
+.productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 200px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* BOTÓN */
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  background: #ffd700;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* ANIMACIÓN */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: aparecer 1s forwards;
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SIVAZ</h1>
+  <p>Materia Prima para Panaderos</p>
+</header>
+
+<div class="container">
+
+  <h2 class="fade-in">Nuestros Productos</h2>
+
+  <div class="productos">
+
+    <div class="card fade-in">
+      <h3>Harina</h3>
+      <p>3 tipos diferentes para panadería</p>
+    </div>
+
+    <div class="card fade-in">
+      <h3>Azúcar</h3>
+      <p>Calidad ideal para repostería</p>
+    </div>
+
+    <div class="card fade-in">
+      <h3>Manteca</h3>
+      <p>Perfecta para pan y pasteles</p>
+    </div>
+
+  </div>
+
+  <button onclick="mostrarMensaje()">Contáctanos</button>
+
+  <p id="mensaje" style="display:none; margin-top:20px;">
+    📞 Visítanos o contáctanos para pedidos grandes
+  </p>
+
+</div>
+
+<script>
+function mostrarMensaje() {
+  document.getElementById("mensaje").style.display = "block";
+}
+</script>
+
+</body>
+</html>
